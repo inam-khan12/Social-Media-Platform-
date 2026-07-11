@@ -1,5 +1,5 @@
 import bcrypt from "bcrypt";
-import { signupSchema } from "../validators/auth.validator.js";
+import { signupSchema } from "../validatoors/auth.validator.js";
 import { findUserByEmail, createUser } from "../models/user.model.js";
 import { generateToken } from "../utils/generateToken.js";
 

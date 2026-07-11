@@ -5,6 +5,8 @@ import db from "./config/db.js"
 import authRoutes from "./routes/auth.route.js"
 import postRoutes from "./routes/post.route.js"
 import likeRoutes from "./routes/like.route.js"
+import commentRoutes from "./routes/comment.route.js"
+import followRoutes from "./routes/follow.route.js"
 
 dotenv.config();
 
@@ -14,6 +16,8 @@ app.use(express.json());
 app.use("api/auth" , authRoutes);
 app.use("api/posts" , postRoutes);
 app.use("api/likes" , likeRoutes)
+app.use("api/comments" , commentRoutes)
+app.use("api/follow" , followRoutes)
 
 
 app.use(cookieparser());
