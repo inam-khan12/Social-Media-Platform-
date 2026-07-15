@@ -19,12 +19,15 @@ const useAuthStore = create((set) => ({
       return data;
 
     } catch (error) {
-      set({ loading: false });
+  console.log("Status:", error.response?.status);
+  console.log("Response:", error.response?.data);
 
-      throw new Error(
-        error.response?.data?.message || "Something went wrong"
-      );
-    }
+  set({ loading: false });
+
+  throw new Error(
+    error.response?.data?.message || "Something went wrong"
+  );
+}
   },
   login: async (formData) => {
   try {
